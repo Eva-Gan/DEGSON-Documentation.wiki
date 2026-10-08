@@ -2,17 +2,12 @@ In most people's perception, the RJ45 network port is just an inconspicuous, bas
 
 However, the gap between standard commercial network ports and industrial-grade RJ45 connectors goes far beyond waterproofing and dustproofing. Beneath the identical appearance and consistent wiring logic lies a total crushing superiority in stability, anti-interference capability, and environmental adaptability. For demanding applications such as industrial automation, outdoor equipment, smart manufacturing, and vehicle-mounted industrial control, this subtle hardware gap directly determines whether a device drops offline, a production line halts, data is distorted, or a system runs stably.
 
-Daily office and home environments are temperature-controlled, clean, vibration-free, and free of electromagnetic interference—conditions where standard RJ45 ports 内部技能. These commercial ports focus on lightweight design and low cost, featuring thin plastic shells, limited latch elasticity, and a protection rating suited only for indoor, dry, and clean environments, completely lacking waterproof, dustproof, or anti-corrosion designs.
+Daily office and home environments are temperature-controlled, clean, vibration-free, and free of electromagnetic interference—conditions where standard RJ45 ports. These commercial ports focus on lightweight design and low cost, featuring thin plastic shells, limited latch elasticity, and a protection rating suited only for indoor, dry, and clean environments, completely lacking waterproof, dustproof, or anti-corrosion designs.
 
 Conversely, industrial sites are never "gentle." High-frequency machine vibrations, outdoor wind, frost and rain, extreme high-to-low temperature swings, strong electromagnetic interference from motors and frequency converters, and continuous erosion by dust and oil... Under such working conditions, all the shortcomings of standard network ports are infinitely magnified: slight vibrations cause loose connections and frequent disconnections; moisture and dust intrusion lead to oxidized contacts and poor contact; electromagnetic interference triggers data packet loss and latency; and extreme cold or heat causes direct hardware failure.
 
 When industrial equipment malfunctions unexpectedly, production lines stop for no apparent reason, monitoring data breaks, or remote control fails, root-cause analysis often reveals that the core problem is not the motherboard, system, or software, but a neglected standard network port that simply could not withstand the rigors of the industrial environment. The emergence of industrial-grade RJ45 connectors is designed to bridge all these scene vulnerabilities and achieve an all-dimensional upgrade.
 
-![Commercial vs Industrial RJ45 Comparison](Commercial-vs-Industrial-RJ45-Comparison.png)
-
-![Commercial vs Industrial RJ45 Comparison (continued)](Commercial-vs-Industrial-RJ45-Comparison-2.png)
-
-*Figure 1: Comparison between commercial and industrial RJ45 connectors*
 
 ---
 
