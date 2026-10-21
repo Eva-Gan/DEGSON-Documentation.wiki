@@ -1,7 +1,3 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><p>以下是按原文转换的 Markdown 格式：</p>
-<hr>
 <h1>How to Read UL Electrical Ratings on Terminal Blocks and Select the Right Model</h1>
 <p>Reading a UL rating correctly means asking two questions before you look at the number. First, which Use Group under UL 1059 does the "rated voltage" belong to — because the same 300 V terminal can be legal in one industry and not in another. Second, which wire size was the "rated current" tested with — because current is a temperature-rise result, not a physical ceiling. What the housing prints is often incomplete; the authoritative record is the certification page for that exact model number in <a href="https://productiq.ulprospector.com/">UL Product iQ</a>. This guide walks through both sides — voltage and current — and closes with how to verify the same parameters on terminalblock case.</p>
 <h2>Voltage rating is set by clearance, creepage and Use Group</h2>
